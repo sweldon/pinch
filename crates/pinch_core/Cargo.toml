@@ -1,0 +1,4 @@
+[package]
+name = "pinch_core"
+version.workspace = true
+edition.workspace = true

@@ -1,0 +1,7 @@
+[package]
+name = "pinch"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+pinch_core = { path = "../pinch_core" }
