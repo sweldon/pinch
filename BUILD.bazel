@@ -1,6 +1,4 @@
-load("@rules_rust//rust:defs.bzl", "rust_binary")
-
-rust_binary(
+alias(
     name = "pinch",
-    srcs = ["src/main.rs"],
+    actual = "//crates/pinch",
 )
