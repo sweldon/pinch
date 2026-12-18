@@ -24,7 +24,7 @@ A gradient points uphill, so you step against it to reduce the loss. `lr`, the l
 
 ## Checklist
 - [x] 1 `predict`: red → green (refactor: drop the needless `return`)
-- [ ] 2a `mean`: red → green (tests are in `00-mean-and-tests.md`)
+- [x] 2a `mean`: red → green (early `return None`, `iter().sum::<f64>() / len() as f64`)
 - [ ] 2b `mse`: red → green. Learn approximate float comparison (`(a - b).abs() < 1e-9`)
 - [ ] 3 `gradients`: red → green
 - [ ] 4 `train`: red → green (the "it learned!" moment)
