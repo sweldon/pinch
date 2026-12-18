@@ -1,5 +1,6 @@
-use pinch_core::greet;
+// This is where the magic happens
+use pinch_core::predict;
 
 fn main() {
-    println!("{}", greet("Rust"));
+    println!("{}", predict(1.0, 2.0, 3.0));
 }

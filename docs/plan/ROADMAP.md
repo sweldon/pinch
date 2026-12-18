@@ -10,8 +10,8 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 
 | # | Build | AI concept | Rust / engineering concept | Status |
 |---|---|---|---|---|
-| 0 | `mean` + first tests | basic statistics | functions, `Option`, slices, `#[test]`, `rust_test` | 🟨 |
-| 1 | Linear regression | loss functions, gradient descent | `Vec`, loops, structs | ⬜ |
+| 0 | first tests (red → green) | n/a | functions, `#[test]`, `assert_eq!`, return values | ✅ |
+| 1 | Linear regression (incl. `mean`, MSE) | loss functions, gradient descent | `Option`, slices, iterators, loops, structs, `rust_test` | 🟨 |
 | 2 | `Tensor` type + **`Backend` trait** (`CpuBackend`) | linear algebra | `impl`, traits, operator overloading | ⬜ |
 | 3 | **Autograd** (automatic differentiation) | backpropagation, computation graphs | ownership/borrowing, `Rc`/`RefCell` or indices into an arena | ⬜ |
 | 4 | Multi-layer network → XOR → MNIST | layers, activations, training on real data | file I/O, first external crate (`crate_universe`) | ⬜ |
