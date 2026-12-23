@@ -25,7 +25,7 @@ A gradient points uphill, so you step against it to reduce the loss. `lr`, the l
 ## Checklist
 - [x] 1 `predict`: red → green (refactor: drop the needless `return`)
 - [x] 2a `mean`: red → green (early `return None`, `iter().sum::<f64>() / len() as f64`)
-- [ ] 2b `mse`: red → green. Learn approximate float comparison (`(a - b).abs() < 1e-9`)
+- [x] 2b `mse`: red → green with `zip`/`map`/`powi`/`collect` + `mean().expect()`. Refactor: needless return, clear expect message, guard mismatched lengths (`zip` truncates silently)
 - [ ] 3 `gradients`: red → green
 - [ ] 4 `train`: red → green (the "it learned!" moment)
 - [ ] Experiment: try a huge `lr` and watch the loss explode; try a tiny `lr` and watch it crawl
